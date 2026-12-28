@@ -1,8 +1,34 @@
 // Lista de vídeos do YouTube (IDs extraídos das URLs)
 const channels = [
-    { id: 'LakjhD7SWRE', name: 'aula - 01' },
-    { id: 'e8dQeAIUIs8', name: 'aula - 02' },
-    { id: 'd0jiLHJGRwM', name: 'aula - 03' },
+    { id: 'RJtZ-DyT9TA', name: 'Conhecendo Lucas Almeida' },
+    { id: 'n4JYwdgBcwc', name: 'Importância da Gestão do tempo e produtividade' },
+    { id: 'ZBOzgFd2ZvE', name: 'Gestão do Tempo e Produtividade Aplicados' },
+    { id: 'boTw__rg-ec', name: 'Não é Depois, é Agora I' },
+    { id: 'K_dDq8CgLyM', name: 'Módulo 2: Introdução' },
+    { id: 'MGxo8dOItBE', name: 'Como transformar hábitos' },
+    { id: 'qMhHMHPT-tY', name: 'Etapas do ciclo de desenvolvimento' },
+    { id: 'fnkNWNC3yss', name: 'A vida em alta performance' },
+    { id: 'QJn2WydZAMQ', name: 'Não é depois, é agora II' },
+    { id: 'xL-lZc8PFD0', name: 'Módulo 3: Introdução' },
+    { id: 'ErHKujYlGl0', name: 'Agenda, a importância da utilização' },
+    { id: 'ekXwGLBR--E', name: 'Tutorial do Google Agenda' },
+    { id: 'rdKpzoYDF_A', name: 'Lista de tarefas, não confie na memória' },
+    { id: 'yMJ1If03ELQ', name: 'Tutorial Microsoft TO DO' },
+    { id: 'NvbqDp9QGuI', name: 'Tutorial Trello' },
+    { id: 'EDgl7bVCK78', name: 'Não é depois, é agora III' },
+    { id: 'hgLdVF99iR4', name: 'Como definir prioridades' },
+    { id: 'SAeSqlPDeD0', name: 'Vício da adrenalina' },
+    { id: 'ysbv7N5qT88', name: 'Módulo 4: Introdução' },
+    { id: '6sACoVpG2vI', name: 'Frente às prioridades, como lidar' },
+    { id: 'Uo8a13Wei4g', name: 'Como manter o foco' },
+    { id: 'DnADRzWW_yo', name: 'Estado de Flow' },
+    { id: 'PmTOvz7MF4s', name: 'Técnica Pomodoro' },
+    { id: 'p2ZLvUAn65o', name: 'Procrastinação, como encarar' },
+    { id: 'FT8869eBF-Y', name: 'Módulo 5: Introdução' },
+    { id: 'FRnPkP8KTHE', name: 'Equilíbrio entre a vida pessoal e profissional' },
+    { id: 'J_tvMSIV8oc', name: 'Pequenos hábitos, grandes conquistas' },
+    { id: 'H_B81Gvw8k8', name: 'Disciplina, constância e resultados' },
+    { id: '1oEqnm_vRrE', name: 'Não é depois, é agora IV' }
 ];
 
 // Estado atual
